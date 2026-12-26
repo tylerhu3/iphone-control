@@ -21,9 +21,16 @@ core.[0-9]*
 shots/
 THIRD_PARTY_LICENSES.html
 
-# Python release tooling
-/packaging/__pycache__/
-/tests/device/__pycache__/
+# Python tooling & caches
+**/__pycache__/
+.pytest_cache/
+
+# Packaging, coverage & device benchmark outputs
+/dist/
+/iphone-control.rb
+/coverage/
+*.profraw
+tests/device/*.json
 
 # macOS Finder metadata
 .DS_Store

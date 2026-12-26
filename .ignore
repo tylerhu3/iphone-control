@@ -1,0 +1,15 @@
+# ripgrep / fd ignore list for committed high-noise files (mirrors .aiignore)
+
+Cargo.lock
+website/pnpm-lock.yaml
+vendor/
+docs/dev/archive/
+docs/images/
+website/public/
+.claude-plugin/icon.png
+crates/ictl-ui/tests/fixtures/*.xml
+crates/ictl-sign/testdata/*.bin
+crates/ictl-sign/testdata/*.der
+CHANGELOG.md
+CHANGELOG.zh-CN.md
+README.zh-CN.md

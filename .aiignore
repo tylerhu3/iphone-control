@@ -1,0 +1,26 @@
+# Tool-agnostic ignore list for AI indexing and search (committed but high-noise files)
+
+# Lockfiles
+Cargo.lock
+website/pnpm-lock.yaml
+
+# Vendored upstream dependencies (excluded from workspace lint/test/fmt)
+vendor/
+
+# Archived / obsolete dev docs
+docs/dev/archive/
+
+# Large binary/media assets
+docs/images/
+website/public/
+.claude-plugin/icon.png
+
+# Large XML/binary test fixtures
+crates/ictl-ui/tests/fixtures/*.xml
+crates/ictl-sign/testdata/*.bin
+crates/ictl-sign/testdata/*.der
+
+# Changelogs & mirrored Chinese root docs
+CHANGELOG.md
+CHANGELOG.zh-CN.md
+README.zh-CN.md
